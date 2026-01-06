@@ -1,0 +1,9 @@
+1st 10 
+for 11
+git log -n 5
+git log -n 5 --oneline
+
+
+for 12
+git revert abc 123
+:q!
